@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BWBMart Assessment - Mahesh Katula</title>
+    
+    <script type="text/javascript">
+      !function(){"use strict";!function(e,t){var r=e.amplitude||{_q:[],_iq:{}};if(r.invoked)e.console&&console.error&&console.error("Amplitude snippet has been loaded.");else{var n=function(e,t){e.prototype[t]=function(){return this._q.push({name:t,args:Array.prototype.slice.call(arguments,0)}),this}},s=function(e,t,r){return function(n){e._q.push({name:t,args:Array.prototype.slice.call(arguments,0),resolve:n})}},o=function(e,t,r){e._q.push({name:t,args:Array.prototype.slice.call(arguments,0)})},i=function(e,t,r){e[t]=function(){if(r)return{promise:new Promise(((n,s)=>{e._q.push({name:t,args:Array.prototype.slice.call(arguments,0),resolve:n,reject:s})}))}}},a=function(e){for(var t=0;t<m.length;t++)i(e,m[t],!1);for(var r=0;r<c.length;r++)i(e,c[r],!0)};r.invoked=!0;
+      
+
+      var u=t.createElement("script");u.type="text/javascript",u.async=!0,u.src="https://cdn.amplitude.com/libs/analytics-browser-2.6.2-min.js.gz",u.onload=function(){e.amplitude.runQueuedFunctions||console.log("[Amplitude] Error: could not load SDK")};
+      
+      var p=t.getElementsByTagName("script")[0];p.parentNode.insertBefore(u,p);for(var l=function(){return this._q=[],this},d=["add","append","clearAll","prepend","set","setOnce","unset","preInsert","postInsert","remove","getUserProperties"],v=0;v<d.length;v++)n(l,d[v]);r.Identify=l;for(var f=function(){return this._q=[],this},h=["getEventProperties","setProductId","setQuantity","setPrice","setRevenue","setRevenueType","setEventProperties"],y=0;y<h.length;y++)n(f,h[y]);r.Revenue=f;var m=["getDeviceId","setDeviceId","getSessionId","setSessionId","getUserId","setUserId","setOptOut","setTransport","reset","extendSession"],c=["init","add","remove","track","logEvent","identify","groupIdentify","setGroup","revenue","flush"];a(r),r.createInstance=function(e){return r._iq[e]={_q:[]},a(r._iq[e]),r._iq[e]},e.amplitude=r}}(window,document)}();
+      
+      amplitude.init('b3a77258d5f4fa15b88ee76f6df2f08a');
+    </script>
+    
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+        .btn { padding: 15px 30px; margin: 20px; font-size: 18px; cursor: pointer; border: none; border-radius: 5px; color: white; }
+        #signup { background-color: #007bff; }
+        #demo { background-color: #28a745; }
+    </style>
+</head>
+<body>
+    <h1>BWBmart Data Assessment</h1>
+    <p>Created by Mahesh Katula</p>
+    
+    <button id="signup" class="btn">Sign Up</button>
+    <button id="demo" class="btn">Request Demo</button>
+
+    <script>
+
+        amplitude.track('Page Viewed');
+
+        document.getElementById('signup').addEventListener('click', function() {
+            amplitude.track('Clicked Sign Up');
+            alert('Sign Up Tracked!');
+        });
+
+        document.getElementById('demo').addEventListener('click', function() {
+            amplitude.track('Clicked Request Demo');
+            alert('Request Demo Tracked!');
+        });
+    </script>
+</body>
+</html>
